@@ -49,12 +49,11 @@ export default function Home({ language }: Props) {
                         <span className="eyebrow">{en ? "SELECTED WORK" : "TRABALHOS SELECIONADOS"}</span>
                         <h2>{en ? "Featured projects" : "Projetos em destaque"}</h2>
                     </div>
-                    <span className="section-count">04 / 04</span>
                 </div>
 
                 <div className="project-grid">
-                    {projects.map((project) => (
-                        <ProjectCard key={project.id} project={project} language={language} />
+                    {projects.map((project, index) => (
+                        <ProjectCard key={project.id} project={project} language={language} index={index} total={projects.length} />
                     ))}
                 </div>
             </section>

@@ -103,6 +103,43 @@ export const projects = [
         screenshots: [] as ProjectScreenshots[]
     },
     {
+        id: "custocerto",
+        title: "CustoCerto",
+        status: {
+            pt: "Em desenvolvimento",
+            en: "In development"
+        },
+        description: {
+            pt: "Aplicativo móvel para controle de custos de produção artesanal. Gerencie ingredientes, embalagens, estoque e receitas, calcule custos automaticamente e registre produções. Importação de notas fiscais via QR code.",
+            en: "Mobile app for managing production costs of artisanal products. Manage ingredients, packaging, inventory and recipes, calculate costs automatically and record productions. Import invoices via QR code."
+        },
+        highlights: {
+            pt: [
+                "Cadastro de ingredientes e embalagens com controle de estoque",
+                "Receitas com foto, ingredientes e cálculo automático de custos",
+                "Dois métodos de precificação: multiplicador e por hora",
+                "Importação de NFC-e via QR code e portal SEFAZ",
+                "Histórico de movimentações e relatórios de produção",
+                "Gráficos de evolução de custos",
+                "Interface intuitiva com onboarding guiado",
+                "Funciona offline (banco local SQLite)"
+            ],
+            en: [
+                "Ingredient and packaging management with inventory control",
+                "Recipes with photo, ingredients and automatic cost calculation",
+                "Two pricing methods: multiplier and hourly rate",
+                "NFC-e import via QR code and SEFAZ portal",
+                "Movement history and production reports",
+                "Cost evolution charts",
+                "Intuitive interface with guided onboarding",
+                "Works offline (local SQLite database)"
+            ]
+        },
+        technologies: ["Expo SDK 58", "React Native 0.88", "TypeScript", "Expo Router", "Expo SQLite", "expo-camera", "expo-image-picker", "expo-media-library", "react-native-gifted-charts", "react-native-webview"],
+        playStore: "",
+        screenshots: [] as ProjectScreenshots[]
+    },
+    {
         id: "tcc-pbev",
         title: "Assistente PBEV",
         status: {

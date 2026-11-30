@@ -19,12 +19,17 @@ type Project = {
 type Props = {
     project: Project;
     language: "pt" | "en";
+    index?: number;
+    total?: number;
 };
 
-export default function ProjectCard({ project, language }: Props) {
+export default function ProjectCard({ project, language, index, total }: Props) {
     return (
-        <article className="project-card">
+        <Link to={`/projects/${project.id}`} className="project-card">
             <div className="project-card-top">
+                {index !== undefined && total !== undefined && (
+                    <span className="project-number">{(index + 1).toString().padStart(2, '0')} / {total.toString().padStart(2, '0')}</span>
+                )}
                 <span className="project-status">{project.status[language]}</span>
                 <span className="project-arrow">↗</span>
             </div>
@@ -38,9 +43,9 @@ export default function ProjectCard({ project, language }: Props) {
                 ))}
             </div>
 
-            <Link className="project-link" to={`/projects/${project.id}`}>
+            <span className="project-link">
                 {language === "pt" ? "Ver projeto" : "View project"} →
-            </Link>
-        </article>
+            </span>
+        </Link>
     );
 }
