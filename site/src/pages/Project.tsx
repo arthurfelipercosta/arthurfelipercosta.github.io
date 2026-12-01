@@ -2,6 +2,7 @@
 
 import { Link, useParams } from "react-router-dom";
 import { projects } from "../data/projects";
+import SkillBadge from "../components/SkillBadge";
 
 type Props = {
     language: "pt" | "en";
@@ -57,7 +58,7 @@ export default function Project({ language }: Props) {
                 <h2>{en ? "Technologies" : "Tecnologias"}</h2>
                 <div className="tags">
                     {project.technologies.map((technology) => (
-                        <span key={technology}>{technology}</span>
+                        <SkillBadge key={technology} name={technology} />
                     ))}
                 </div>
             </div>

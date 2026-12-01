@@ -2,7 +2,9 @@
 
 import { Link } from "react-router-dom";
 import ProjectCard from "../components/ProjectCard";
+import SkillBadge from "../components/SkillBadge";
 import { projects } from "../data/projects";
+import { resumeData } from "../data/resume";
 
 type Props = {
     language: "pt" | "en";
@@ -39,7 +41,10 @@ export default function Home({ language }: Props) {
                 </div>
 
                 <div className="hero-tech">
-                    <span>React Native</span><span>TypeScript</span><span>Python</span><span>REST APIs</span>
+                    <SkillBadge name="React Native" />
+                    <SkillBadge name="TypeScript" />
+                    <SkillBadge name="Python" />
+                    <SkillBadge name="REST APIs" />
                 </div>
             </section>
 
@@ -58,6 +63,28 @@ export default function Home({ language }: Props) {
                 </div>
             </section>
 
+            <section id="skills" className="section">
+                <div className="section-heading">
+                    <div>
+                        <span className="eyebrow">{en ? "TECH STACK" : "STACK TECNOLÓGICA"}</span>
+                        <h2>{en ? "Skills & technologies" : "Habilidades e tecnologias"}</h2>
+                    </div>
+                </div>
+
+                <div className="skills-grid">
+                    {resumeData[language].skills.map((group) => (
+                        <div key={group.category} className="skill-group">
+                            <h3 className="skill-group-title">{group.category}</h3>
+                            <div className="skill-items">
+                                {group.items.map((skill) => (
+                                    <SkillBadge key={skill} name={skill} />
+                                ))}
+                            </div>
+                        </div>
+                    ))}
+                </div>
+            </section>
+
             <section id="about" className="section about-section">
                 <span className="eyebrow">{en ? "ABOUT ME" : "SOBRE MIM"}</span>
                 <h2>{en ? "Software development with a practical mindset." : "Desenvolvimento de software com foco em soluções práticas."}</h2>
@@ -67,7 +94,7 @@ export default function Home({ language }: Props) {
                         : "Graduado em Engenharia da Computação pela UFRN, com experiência no desenvolvimento de aplicativos mobile, manutenção de software em produção e criação de integrações e automações."}
                 </p>
                 <Link className="text-link" to="/resume">
-                    {en ? "View résumé" : "Ver currículo e resume"} →
+                    {en ? "View resume" : "Ver currículo e resume"} →
                 </Link>
             </section>
 

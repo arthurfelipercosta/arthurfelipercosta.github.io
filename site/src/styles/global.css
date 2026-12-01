@@ -106,10 +106,13 @@ button { font: inherit; }
 .resume-item-description { color: var(--muted); line-height: 1.8; margin: 12px 0 0; padding-left: 20px; }
 .resume-item-description li { margin-bottom: 6px; }
 .resume-item-details { color: var(--muted); margin: 8px 0 0; font-size: .95rem; }
+.skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 48px; }
+.skill-group-title { font: 600 1.05rem "Space Grotesk", sans-serif; margin: 0 0 14px; color: #edf0f7; }
 .resume-skills { display: flex; flex-direction: column; gap: 24px; }
 .skill-group h4 { font: 600 1rem; margin-bottom: 12px; }
 .skill-items { display: flex; flex-wrap: wrap; gap: 10px; }
-.skill-tag { color: var(--muted); border: 1px solid var(--border); padding: 8px 12px; border-radius: 6px; font-size: .85rem; }
+.skill-tag { color: var(--muted); border: 1px solid var(--border); padding: 8px 12px; border-radius: 6px; font-size: .85rem; display: inline-flex; align-items: center; gap: 8px; }
+.skill-icon { width: 18px; height: 18px; object-fit: contain; flex-shrink: 0; }
 .resume-downloads { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 50px; padding-top: 30px; border-top: 1px solid var(--border); }
 .resume-languages { display: flex; flex-wrap: wrap; gap: 20px; }
 .language-item { display: flex; gap: 8px; }
@@ -123,6 +126,7 @@ button { font: inherit; }
   .hero h1 { font-size: clamp(2.7rem, 12vw, 4rem); }
   .hero-description { font-size: 1rem; }
   .project-grid { grid-template-columns: 1fr; }
+  .skills-grid { grid-template-columns: 1fr; gap: 28px; }
   .section { padding: 50px 0; }
   .project-detail { padding-top: 36px; padding-bottom: 70px; }
   .project-detail .eyebrow { margin-top: 36px; }

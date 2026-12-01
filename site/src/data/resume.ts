@@ -142,7 +142,7 @@ export const resumeData: Record<"pt" | "en", ResumeContent> = {
       },
       {
         category: "Ferramentas",
-        items: ["Git", "Azure DevOps", "Power BI", "Insomnia"]
+        items: ["Git", "Power BI", "Insomnia"]
       }
     ],
     languages: [
@@ -252,7 +252,7 @@ export const resumeData: Record<"pt" | "en", ResumeContent> = {
       },
       {
         category: "Tools",
-        items: ["Git", "Azure DevOps", "Power BI", "Insomnia"]
+        items: ["Git", "Power BI", "Insomnia"]
       }
     ],
     languages: [

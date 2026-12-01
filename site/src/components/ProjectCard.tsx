@@ -1,6 +1,7 @@
 // src/components/ProjectCard.tsx
 
 import { Link } from "react-router-dom";
+import SkillBadge from "./SkillBadge";
 
 type Project = {
     id: string;
@@ -39,7 +40,7 @@ export default function ProjectCard({ project, language, index, total }: Props) 
 
             <div className="tags">
                 {project.technologies.map((technology) => (
-                    <span key={technology}>{technology}</span>
+                    <SkillBadge key={technology} name={technology} />
                 ))}
             </div>
 
