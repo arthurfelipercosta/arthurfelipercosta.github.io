@@ -1,5 +1,6 @@
 // src/pages/Resume.tsx
 
+import SkillBadge from "../components/SkillBadge";
 import { resumeData } from "../data/resume";
 
 type Props = {
@@ -110,7 +111,7 @@ export default function Resume({ language }: Props) {
                             <h4>{skillGroup.category}</h4>
                             <div className="skill-items">
                                 {skillGroup.items.map((skill, i) => (
-                                    <span key={i} className="skill-tag">{skill}</span>
+                                    <SkillBadge key={i} name={skill} />
                                 ))}
                             </div>
                         </div>
