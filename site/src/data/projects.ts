@@ -77,8 +77,8 @@ export const projects = [
         id: "calculadora-do-feirante",
         title: "Calculadora do Feirante",
         status: {
-            pt: "Em desenvolvimento",
-            en: "In development",
+            pt: "Publicado",
+            en: "Published",
         },
         description: {
             pt: "Aplicativo mobile voltado a feirantes e pequenos comerciantes, com cadastro de produtos vendidos por unidade ou por quilograma, montagem da cesta de compras, cálculo automático do total e cálculo do troco a partir do valor recebido.",
@@ -99,7 +99,7 @@ export const projects = [
             ],
         },
         technologies: ["React Native", "TypeScript"],
-        playStore: "",
+        playStore: "https://play.google.com/store/apps/details?id=com.arthurfrc.calculadora.feirante",
         screenshots: [] as ProjectScreenshots[]
     },
     {

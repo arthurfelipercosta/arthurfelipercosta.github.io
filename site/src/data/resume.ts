@@ -95,6 +95,17 @@ export const resumeData: Record<"pt" | "en", ResumeContent> = {
           "Desenvolvimento de aplicativo mobile para cálculos operacionais utilizando React Native, TypeScript e Expo",
           "Implementação de regras de negócio, lógica de cálculo e interface de usuário"
         ]
+      },
+      {
+        title: "Calculadora do Feirante",
+        type: "Aplicativo Mobile - Projeto pessoal - Google Play Store",
+        period: "07/2026 - 12/2026",
+        description: [
+          "Desenvolvimento e publicação de aplicativo mobile para feirantes utilizando React Native, TypeScript e Expo",
+          "Cadastro de produtos com preço por unidade ou por quilograma",
+          "Montagem de cesta de compras com cálculo automático do total e do troco",
+          "Responsável pelo ciclo completo do produto: desenvolvimento, testes, publicação e manutenção"
+        ]
       }
     ],
     education: [
@@ -205,7 +216,18 @@ export const resumeData: Record<"pt" | "en", ResumeContent> = {
           "Development of mobile application for operational calculations using React Native, TypeScript and Expo",
           "Implementation of business rules, calculation logic and user interface"
         ]
-      }
+      },
+      {
+        title: "Market Vendor Calculator",
+        type: "Mobile App - Personal Project - Google Play Store",
+        period: "07/2026 - 12/2026",
+        description: [
+          "Development and publication of a mobile application for market vendors using React Native, TypeScript and Expo",
+          "Product registration with unit-based or per-kilogram pricing",
+          "Shopping basket management with automatic total and change calculation",
+          "Responsible for the complete product cycle: development, testing, publication and maintenance"
+        ]
+      },
     ],
     education: [
       {
